@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e84343;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: #fff;
+    width: 300px;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 24px;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.slot-selector {
+    margin-bottom: 20px;
+}
+
+.slot-selector select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #000;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #000;
+    text-align: left;
+    border-bottom: 1px solid #000;
+}
+
+.payment-options {
+    margin-bottom: 20px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.option img {
+    width: 30px;
+    height: 30px;
+}
+
+.option span {
+    flex: 1;
+    text-align: left;
+    margin-left: 10px;
+    font-size: 16px;
+    color: #000;
+}
+
+.option input {
+    margin-left: 10px;
+}
+
+.place-order {
+    background-color: #f58b7b;
+    color: black;
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    width: 100%;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.place-order:hover {
+    background-color: #f06a5d;
+}

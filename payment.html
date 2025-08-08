@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Page</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Pay Now</h1>
+        <div class="slot-selector">
+            <select>
+                <option>Choose your slot</option>
+                <option value="8:00 t0 10:00">8:00 t0 10:00</option>
+                <option value="12:00 t0 1:30">12:00 t0 1:30</option>
+                <option value="3:00 t0 4:30">3:00 t0 4:30</option>
+            </select>
+        </div>
+        <h2>PAY ONLINE</h2>
+        <div class="payment-options">
+            <div class="option">
+                <img src="images/upi.jpg" alt="UPI">
+                <span>UPI</span>
+                <input type="radio" name="payment" value="upi">
+            </div>
+            <div class="option">
+                <img src="images/phonepay.png" alt="PhonePe">
+                <span>PhonePe</span>
+                <input type="radio" name="payment" value="phonepay">
+            </div>
+            <div class="option">
+                <img src="images/googlepay.jpg" alt="GPay">
+                <span>Googlepay</span>
+                <input type="radio" name="payment" value="gpay">
+            </div>
+            <div class="option">
+                <img src="images/Paytm.png" alt="Paytm">
+                <span>Paytm</span>
+                <input type="radio" name="payment" value="paytm">
+            </div>
+        </div>
+        <a href="token.html"><button class="place-order">Place Order</button></a>
+    </div>
+</body>
+</html>

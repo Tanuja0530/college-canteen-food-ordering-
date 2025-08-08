@@ -1,0 +1,133 @@
+body{
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    background-color: #e84343;
+}
+.wrapper{
+    text-align: center;
+    background: #fff;  
+    border-radius: 5px;
+    width: 350px;
+    height: 700px;
+}
+h1{
+    color: black;
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+form{
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+form input{
+    margin-bottom: 5px;
+    border: 1px solid rgba(0, 0, 0, 0.4);
+    outline:none;
+}
+form input:focus{
+    border: 1px solid rgba(0, 0, 0, 0.7);
+    background: #efefef;
+}
+input[type="text"],input[type="password"]{
+    padding-left: 10px;
+    position: relative;
+    height: 35px;
+    font-size: 20px;
+    text-size-adjust: 5px;
+}
+input::placeholder{
+    font-weight: normal;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+input:focus::placeholder{
+    position: absolute;
+    font-size: 10px;
+    transform: translateY(-5px);
+}
+form button{
+    border: none;
+    background-color:#043fff;
+    padding: 5px 0;
+    margin-top: 70px;
+    color: #fff;
+    border-radius: 3px;
+    font-weight: bold;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    outline: none;
+    cursor: pointer;
+    width: 225px;
+    position: absolute;
+    top: 58%;
+    left:4%;
+    transform:translate(-50, -50);
+}
+form button :active{
+    background: #2c58fe;
+    transform: scale(0.995)
+
+}
+#Studen-ID{
+    text-align: left;
+    margin-top: -8px;
+    margin-bottom: 10px;
+}
+#email-address{
+    text-align: left;
+    margin-top: -8px;
+    margin-bottom: 10px;
+}
+#Mobilenumber{
+    text-align: left;
+    margin-top: -8px;
+    margin-bottom: 10px;
+}
+#Fullname{
+    text-align: left;
+    margin-top: -8px;
+    margin-bottom: 10px;
+}
+#Username{
+    text-align: left;
+    margin-top: -8px;
+    margin-bottom: 10px;
+}
+#Password{
+    text-align: left;
+    margin-top: -8px;
+    margin-bottom: 10px;
+}
+#ConfirmPassword{
+    text-align: left;
+    margin-top: -8px;
+    margin-bottom: 10px;
+}
+
+div .input-box span{
+    color: red;
+}
+p{
+    margin-top: 2px;
+    font-weight: bold;
+}
+.Signup-button{
+    margin-top: 190px;
+    width: 240px;
+}
+.terms{
+    margin-top: 40px;
+}
+p .terms span{
+    color: red;
+}
+.slogon{
+    margin-top: 0px;
+    font-size: large;
+}

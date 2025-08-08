@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page 2</title>
+    <link rel="stylesheet" href="page2.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="right-menu">
+            <a href="page2.html">
+                <i class='bx bx-cart'></i>
+            </a>
+            <a href="#">Offers</a>
+        </div>
+    </div>
+    <div class="container">
+        <div class="cart">
+            <h2>Cart Details</h2>
+            <ul id="cart-items">
+                <!-- Cart items will be added dynamically here -->
+            </ul>
+            <p><strong>Total Amount: $<span id="totalAmount"></span></strong></p>
+        </div>
+    </div>
+    <button onclick="payment()">Pay Now</button>
+
+    <script>
+        // Retrieve cart items from session storage and display on Page 2
+        const cart = JSON.parse(sessionStorage.getItem('cart'));
+        const cartItemsElement = document.getElementById('cart-items');
+        const totalAmountElement = document.getElementById('totalAmount');
+
+        // Display each item in the cart
+        cart.forEach((product, index) => {
+            const listItem = document.createElement('li');
+            listItem.innerHTML = `<strong>${product.productName}</strong>: ${product.productDesc} - Price: $${product.price}`;
+            cartItemsElement.appendChild(listItem);
+        });
+
+        // Calculate total amount and display
+        const totalAmount = cart.reduce((total, product) => total + product.price, 0);
+        totalAmountElement.textContent = totalAmount.toFixed(2);
+        function payment() {
+            // Redirect to next page
+            window.location.href = "payment.html";
+        }
+    </script>
+</body>
+</html>
